@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ocean Floor: luz e equipamentos do aquário pelo celular</title>
+<meta name="description" content="App gratuito para Android: rampas de luz de amanhecer, entardecer e anoitecer, tomadas e alimentadores do seu aquário.">
+<meta name="theme-color" content="#01040a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ocean Floor">
+<meta property="og:description" content="Rampas de luz, tomadas e alimentadores do aquário em um app gratuito para Android.">
+<meta property="og:image" content="https://walderramos.github.io/oceanfloor/img/capa.jpg">
+<meta property="og:url" content="https://walderramos.github.io/oceanfloor/">
+<link rel="icon" href="img/icone.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <img src="img/icone.png" alt="" width="38" height="38">
+  <strong>OCEAN FLOOR</strong>
+  <nav aria-label="Principal">
+    <a href="#recursos">Recursos</a>
+    <a href="#compatibilidade">Compatibilidade</a>
+    <a class="keep" href="#instalar">Instalar</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="hero" id="hero">
+  <div class="wrap">
+    <div class="text">
+      <h1>A luz do seu aquário, do amanhecer ao luar</h1>
+      <p class="lead">Crie rampas suaves de luz e controle tomadas e alimentadores do aquário pelo celular, direto no Wi-Fi da sua casa. Grátis e sem anúncios.</p>
+      <div class="actions">
+        <a class="btn" href="download/OceanFloor-1.7.apk">Baixar para Android</a>
+        <a href="#instalar">Como instalar</a>
+      </div>
+      <p class="meta">Versão 1.7, 7,4 MB, Android 8 ou mais novo. Versão de testes.</p>
+    </div>
+    <img class="reef" src="img/recife.webp" alt="Recife de corais iluminado" width="480" height="480">
+  </div>
+  <div class="wrap" style="display:block">
+    <div class="day">
+      <div class="day-head"><output id="hora" for="dia">12:00</output><span id="fase">Dia</span></div>
+      <svg viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke-width="3" vector-effect="non-scaling-stroke">
+          <path id="c-azul" stroke="#3b82ff" vector-effect="non-scaling-stroke"/>
+          <path id="c-branco" stroke="#e9f1ff" vector-effect="non-scaling-stroke"/>
+          <path id="c-uv" stroke="#a35bf5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <line id="agora" y1="-6" y2="130" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <input id="dia" type="range" min="0" max="1439" step="5" value="720" aria-label="Hora do dia no exemplo de rampa">
+      <div class="ticks" aria-hidden="true"><span>00h</span><span>06h</span><span>12h</span><span>18h</span><span>24h</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="recursos">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <h2>Três rampas para o dia inteiro</h2>
+        <p>O amanhecer sobe até a luz do dia, o entardecer leva à luz do fim do dia e o anoitecer apaga ou passa para o luar.</p>
+        <ul>
+          <li>Cada LED com a sua cor: UV, branco, azul e outros</li>
+          <li>Horário, duração e dias da semana à sua escolha</li>
+          <li>Controle manual com pausa, sem perder a programação</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/luminaria.webp" alt="Tela da luminária com o gráfico das três rampas" width="390" height="844" loading="lazy">
+    </div>
+    <div class="feature flip" style="--dot:var(--green)">
+      <div>
+        <h2>Bombas, CO₂ e aquecedor no horário</h2>
+        <p>Ligue e desligue tomadas e réguas Wi-Fi com um toque ou por horário. Cada saída da régua vira um equipamento com nome próprio.</p>
+        <ul>
+          <li>Horários por dia da semana</li>
+          <li>Controle direto pelo Wi-Fi de casa</li>
+          <li>Se o roteador mudar o endereço da tomada, o app a encontra de novo</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/tomada.webp" alt="Tela de uma tomada com horários de ligar e desligar" width="390" height="844" loading="lazy">
+    </div>
+    <div class="feature" style="--dot:var(--orange)">
+      <div>
+        <h2>Alimentação e agenda em um lugar só</h2>
+        <p>Solte uma porção na hora ou programe as refeições. A agenda mostra tudo o que vai acontecer no aquário hoje.</p>
+        <ul>
+          <li>Vários aquários no mesmo app</li>
+          <li>Conta opcional: trocou de celular, entrou, voltou tudo</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/agenda.webp" alt="Agenda do dia com luz, bombas e alimentação" width="390" height="844" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="compatibilidade">
+  <div class="wrap">
+    <div class="intro">
+      <h2>O que funciona hoje</h2>
+      <p>O app está em fase de testes. Estes são os aparelhos que ele conhece e onde a programação roda em cada um.</p>
+    </div>
+    <div class="table-scroll"><table>
+      <thead><tr><th scope="col">Aparelho</th><th scope="col">O que faz</th><th scope="col">Onde a programação roda</th></tr></thead>
+      <tbody>
+        <tr><td>Luminárias com controlador Magic Home</td><td>Rampas, cores, luar e controle manual</td><td>Rampa suave pelo celular. Na luminária ficam gravados até 6 degraus por dia, na maioria dos modelos</td></tr>
+        <tr><td>Luminárias com OpenBeken (avançado)</td><td>Rampa suave gravada na luminária</td><td>Na própria luminária, mesmo com o celular longe</td></tr>
+        <tr><td>Tomadas e réguas Wi-Fi compatíveis com Smart Life</td><td>Ligar, desligar e horários</td><td>No celular, que precisa estar no Wi-Fi de casa</td></tr>
+        <tr><td>Alimentadores Wi-Fi compatíveis com Smart Life</td><td>Porção na hora e horários</td><td>No celular, que precisa estar no Wi-Fi de casa</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note"><strong>Cuide dos animais primeiro.</strong> Ainda são poucos os modelos testados. Não deixe aquecedor, oxigenação ou alimentação dependendo só do app, e acompanhe os primeiros dias de perto.</p>
+  </div>
+</section>
+
+<section id="instalar">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Como instalar</h2>
+      <p>O app não está na Play Store, então o Android pede uma permissão a mais na primeira vez.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Baixe no celular</h3><p>Abra esta página no seu Android e toque em <a href="download/OceanFloor-1.7.apk">Baixar para Android</a>.</p></li>
+      <li><h3>Permita a instalação</h3><p>Abra o arquivo baixado. Se o Android pedir, libere a instalação para o navegador que você usou e volte.</p></li>
+      <li><h3>Instale e abra</h3><p>Toque em Instalar. O celular precisa estar no mesmo Wi-Fi dos aparelhos. Para atualizar, instale a versão nova por cima.</p></li>
+    </ol>
+    <p class="sha">Baixe só por este site. Para conferir o arquivo, o SHA-256 da versão 1.7 é<br><code>63c4be52130d2bd7a1127aa39cfed5f92aea2503f0f0f50a6011a289d0aedae8</code></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="intro"><h2>Dúvidas</h2></div>
+    <details><summary>Tem para iPhone?</summary><p>Ainda não. Se você usaria no iPhone, <a href="mailto:lucaswalderramosti@gmail.com?subject=Ocean%20Floor%20para%20iPhone">escreva para nós</a>: o interesse ajuda a decidir.</p></details>
+    <details><summary>É grátis mesmo?</summary><p>Sim. Sem anúncios e sem compras dentro do app.</p></details>
+    <details><summary>Preciso criar conta?</summary><p>Não. A conta é opcional e serve para guardar seus dados se você trocar de celular.</p></details>
+    <details><summary>Funciona fora de casa?</summary><p>Não. O app fala direto com os aparelhos pelo Wi-Fi de casa. O que está gravado na luminária continua rodando sem o celular.</p></details>
+    <details><summary>O Android avisou que o arquivo pode ser perigoso</summary><p>Esse aviso aparece para apps instalados fora da loja. Confira se você baixou por este site antes de continuar.</p></details>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé"><a href="privacidade.html">Política de privacidade</a><a href="mailto:lucaswalderramosti@gmail.com">Contato</a></nav>
+  <p>Ocean Floor é um projeto independente, sem vínculo com Magic Home, Smart Life ou OpenBeken. As marcas pertencem aos seus donos.</p>
+</div></footer>
+
+<script src="dia.js"></script>
+</body>
+</html>
