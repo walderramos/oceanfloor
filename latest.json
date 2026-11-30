@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8",
-  "url": "https://walderramos.github.io/oceanfloor/download/OceanFloor-1.8.apk",
+  "versionCode": 15,
+  "versionName": "1.9",
+  "url": "https://walderramos.github.io/oceanfloor/download/OceanFloor-1.9.apk",
   "notes": [
-    "Versão só com luminárias: tomadas e alimentadores saem desta versão"
+    "Luar: 1% fixo nos LEDs ativos, sem ajuste"
   ]
 }

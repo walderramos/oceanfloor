@@ -1,7 +1,7 @@
 // Demonstração da rampa na abertura: a página acende conforme a hora escolhida.
 (function () {
   var root = document.documentElement, $ = function (id) { return document.getElementById(id) }
-  var day = { uv: .55, branco: .75, azul: 1 }, eve = { uv: .35, branco: .12, azul: .72 }, moon = { uv: 0, branco: 0, azul: .05 }
+  var day = { uv: .55, branco: .75, azul: 1 }, eve = { uv: .35, branco: .12, azul: .72 }, moon = { uv: .01, branco: .01, azul: .01 }
   var rgb = { uv: [163, 91, 245], branco: [233, 241, 255], azul: [59, 130, 255] }
   var T = { on: 540, onEnd: 660, dusk: 1020, duskEnd: 1110, off: 1230, offEnd: 1320 }
   var ease = function (x) { return x * x * (3 - 2 * x) }
